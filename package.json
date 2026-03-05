@@ -4,11 +4,15 @@
   "description": "Currency converter API built with TypeScript and Cloudflare Workers",
   "scripts": {
     "dev": "wrangler dev",
-    "type-check": "tsc --noEmit"
+    "type-check": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "devDependencies": {
+    "@cloudflare/vitest-pool-workers": "^0.12.19",
     "@cloudflare/workers-types": "^4.0.0",
     "typescript": "^5.9.3",
+    "vitest": "~3.2.0",
     "wrangler": "^4.70.0"
   }
 }
