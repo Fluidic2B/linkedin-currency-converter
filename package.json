@@ -1,0 +1,14 @@
+{
+  "name": "linkedin-currency-converter",
+  "version": "1.0.0",
+  "description": "Currency converter API built with TypeScript and Cloudflare Workers",
+  "scripts": {
+    "dev": "wrangler dev",
+    "type-check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.0.0",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.70.0"
+  }
+}
