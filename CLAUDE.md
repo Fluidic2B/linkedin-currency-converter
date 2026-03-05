@@ -27,24 +27,6 @@ package.json
 .gitignore          # Ignores node_modules/, dist/, .wrangler/
 ```
 
-## API Endpoints
-
-### `GET /`
-Returns `{"message": "Hello, World!"}`. Health check / hello world.
-
-### `GET /convert` _(to be implemented)_
-Converts a monetary amount between currencies using Treasury exchange rates.
-
-**Query parameters:**
-- `amount` (number) — the value to convert
-- `from` (string) — source currency ISO code (e.g. `"USD"`, `"EUR"`)
-- `to` (string) — target currency ISO code (e.g. `"CAD"`, `"JPY"`)
-
-**Conversion rules:**
-- At least one of `from`/`to` must be `USD` (direct conversion only)
-- Transitive conversions (e.g. CAD → EUR) are **not supported**
-- Rates are sourced from `data/currencies.csv`
-
 ## Data Source
 
 - File: `data/currencies.csv`
